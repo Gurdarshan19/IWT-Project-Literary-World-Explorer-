@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Literary World Explorer | Home</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Georgia, serif;
+    background:#fdf7f0;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background:#4a2c2a;
+}
+
+.navbar-brand{
+    color:#f4a261 !important;
+    font-size:clamp(2rem,3vw,3rem);
+    font-weight:bold;
+}
+
+.nav-link{
+    color:white !important;
+    font-size:clamp(1.5rem,2vw,2rem);
+    margin-left:20px;
+}
+
+.nav-link:hover{
+    color:#f4a261 !important;
+}
+
+/* HERO */
+
+.hero{
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,.55),
+    rgba(0,0,0,.55)),
+    url("library.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    color:white;
+
+    padding:50px;
+}
+
+.hero-content h1{
+
+    font-size:clamp(3rem,8vw,7rem);
+
+    font-weight:bold;
+
+    margin-bottom:30px;
+}
+
+.hero-content p{
+
+    font-size:clamp(2rem,3vw,3rem);
+
+    max-width:1000px;
+
+    margin:auto;
+}
+
+.explore-btn{
+
+    margin-top:40px;
+
+    background:#f4a261;
+
+    color:white;
+
+    border:none;
+
+    padding:18px 40px;
+
+    border-radius:12px;
+
+    text-decoration:none;
+
+    font-size:clamp(1.5rem,2vw,2rem);
+}
+
+.explore-btn:hover{
+
+    background:#e76f51;
+
+    color:white;
+}
+
+/* SECTIONS */
+
+.section-title{
+
+    text-align:center;
+
+    color:#4a2c2a;
+
+    font-size:clamp(3rem,5vw,5rem);
+
+    margin-bottom:50px;
+}
+
+.info-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    text-align:center;
+
+    height:100%;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+    transition:.3s;
+}
+
+.info-card:hover{
+
+    transform:translateY(-10px);
+}
+
+.info-card h3{
+
+    color:#e76f51;
+
+    font-size:clamp(2rem,3vw,3rem);
+
+    margin-bottom:20px;
+}
+
+.info-card p{
+
+    font-size:clamp(1.3rem,2vw,1.8rem);
+}
+
+/* PREVIEW */
+
+.preview{
+
+    background:#fff8ee;
+
+    padding:100px 20px;
+}
+
+.book-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+    text-align:center;
+
+    height:100%;
+}
+
+.book-card h2{
+
+    color:#cd2519;
+}
+
+.book-card p{
+
+    font-size:2rem;
+}
+
+.link-btn{
+
+    background:#f4a261;
+
+    color:white;
+
+    display:inline-block;
+
+    margin-top:30px;
+
+    padding:15px 35px;
+
+    border-radius:10px;
+
+    text-decoration:none;
+    height: 200px;
+    width: 200px;
+    font-size: 2rem;
+}
+
+/* QUOTE */
+
+.quote-section{
+
+    background:#4a2c2a;
+
+    color:white;
+
+    text-align:center;
+
+    padding:100px 20px;
+}
+
+.quote-section p{
+
+    font-size:clamp(2rem,3vw,3rem);
+
+    font-style:italic;
+}
+
+/* FOOTER */
+
+footer{
+
+    background:#2d1a18;
+
+    text-align:center;
+
+    color:white;
+
+    padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+
+<div class="container">
+
+<a class="navbar-brand" href="Home.html">
+
+📚 Literary World Explorer
+
+</a>
+
+<button class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="Home.html">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="Books.html">Books</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="Authors.html">Authors</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="Genres.html">Genres</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="Reading.html">Reading</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+
+Welcome To Literary World Explorer
+
+</h1>
+
+<p>
+
+"Explore timeless books, legendary authors,
+literary movements and stories that have
+inspired generations across the world.
+
+</p>
+
+<a href="#purpose" class="explore-btn">
+
+Start Exploring
+
+</a>
+
+</div>
+
+</section>
+
+<section id="purpose" class="container py-5">
+
+<h2 class="section-title">
+
+Why Literary World Explorer?
+
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-3">
+<div class="info-card">
+<h3>📚 Books</h3>
+<p>
+Explore famous literary works from different genres.
+</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="info-card">
+<h3>✍ Authors</h3>
+<p>
+Learn about the brilliant minds behind timeless writings.
+</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="info-card">
+<h3>🌍 Genres</h3>
+<p>
+Discover thriller, crime, fiction, fantasy and more.
+</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="info-card">
+<h3>📖 Reading</h3>
+<p>
+Follow literature through centuries and generations.
+</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="preview">
+
+<div class="container">
+
+<h2 class="section-title">
+
+Featured Literary Treasures
+
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-3">
+<div class="book-card">
+<h2>The Alchemist</h2>
+<p>Dreams, destiny and self-discovery.</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="book-card">
+<h2>The Silent Patient</h2>
+<p>A psychological thriller full of mystery.</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="book-card">
+<h2>1984</h2>
+<p>A haunting vision of surveillance and control.</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="book-card">
+<h2>Harry Potter</h2>
+<p>The magical journey of a young wizard.</p>
+</div>
+</div>
+
+</div>
+
+<div class="text-center">
+
+<a href="Books.html" class="link-btn">
+
+Explore All Books
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="quote-section">
+
+<p>
+
+“A room without books is like a body without a soul.”
+
+</p>
+
+<br>
+
+<h3>
+
+— Marcus Tullius Cicero
+
+</h3>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 Literary World Explorer |
+A World Of Stories Awaits
+
+</p>
+
+</footer>
+
+
+
+</body>
+</html>

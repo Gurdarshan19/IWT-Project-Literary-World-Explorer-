@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Literary World Explorer | Genres</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Georgia, serif;
+background:#fdf7f0;
+}
+
+.navbar{
+background:#4a2c2a;
+}
+
+.navbar-brand{
+color:#f4a261 !important;
+font-size:clamp(2rem,3vw,3rem);
+font-weight:bold;
+}
+
+.nav-link{
+color:white !important;
+font-size:clamp(1.5rem,2vw,2rem);
+margin-left:15px;
+}
+
+.nav-link:hover{
+color:#f4a261 !important;
+}
+
+.hero{
+
+min-height:70vh;
+
+background:
+linear-gradient(
+rgba(0,0,0,.6),
+rgba(0,0,0,.6)),
+url("library.jpg");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+text-align:center;
+
+color:white;
+
+padding:40px;
+}
+
+.hero h1{
+
+font-size:clamp(5rem,10vw,9rem);
+
+font-weight:bold;
+
+margin-bottom:20px;
+}
+
+.hero p{
+
+font-size:clamp(3rem,5vw,4rem);
+
+max-width:1000px;
+
+margin:auto;
+}
+
+.quick-links{
+
+background:white;
+
+padding:40px;
+text-align:center;
+}
+
+.quick-links a{
+
+display:inline-block;
+
+margin:12px;
+
+padding:20px 35px;
+
+background:#f4a261;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:10px;
+
+font-size:3rem;
+}
+
+.quick-links a:hover{
+
+background:#e76f51;
+}
+
+.genre-section{
+
+padding:100px 20px;
+}
+
+.genre-card{
+
+padding:80px;
+
+border-radius:25px;
+
+color:white;
+
+box-shadow:
+0 10px 30px rgba(0,0,0,.15);
+}
+
+.genre-card h2{
+
+font-size:clamp(4rem,7vw,6rem);
+
+margin-bottom:25px;
+}
+
+.genre-card p{
+
+font-size:2.5rem;
+
+line-height:1.8;
+}
+
+.genre-card ul{
+
+font-size:2.5rem;
+}
+
+.genre-btn{
+
+display:inline-block;
+
+margin-top:20px;
+
+padding:14px 30px;
+
+background:white;
+
+color:#333;
+
+text-decoration:none;
+
+border-radius:12px;
+
+font-size:2.3rem;
+
+font-weight:bold;
+}
+
+.genre-btn:hover{
+color:black;
+}
+
+.thriller{
+background:#e63946;
+}
+
+.crime{
+background:#6a4c93;
+}
+
+.fiction{
+background:#f4a261;
+}
+
+.nonfiction{
+background:#457b9d;
+}
+
+.fantasy{
+background:#2a9d8f;
+}
+
+.drama{
+background:#e76f51;
+}
+
+.historical{
+background:#8d5524;
+}
+
+.poetry{
+background:#d62828;
+}
+
+footer{
+
+background:#2d1a18;
+
+color:white;
+
+text-align:center;
+
+padding:25px;
+
+font-size:1.5rem;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+
+<div class="container">
+
+<a class="navbar-brand" href="Home.html">
+
+📚 Literary World Explorer
+
+</a>
+
+<button
+class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="Home.html">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="Books.html">Books</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="Authors.html">Authors</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="Genres.html">Genres</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="Reading.html">Reading</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div>
+
+<h1>
+
+📚 Explore Literary Genres
+
+</h1>
+
+<p>
+
+Every story belongs somewhere.
+Discover the genres that have shaped
+literature across generations.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="quick-links">
+
+<a href="#thriller">Thriller</a>
+
+<a href="#crime">Crime</a>
+
+<a href="#fiction">Fiction</a>
+
+<a href="#nonfiction">Non-Fiction</a>
+
+<a href="#fantasy">Fantasy</a>
+
+<a href="#drama">Drama</a>
+
+<a href="#historical">Historical</a>
+
+<a href="#poetry">Poetry</a>
+
+</section>
+
+<section id="thriller" class="genre-section container">
+
+<div class="genre-card thriller">
+
+<h2>🔥 Thriller</h2>
+
+<p>
+
+Thriller stories focus on suspense, tension,
+mystery and unexpected twists.
+
+</p>
+
+<ul>
+
+<li>The Silent Patient</li>
+
+</ul>
+
+<a href="Books.html" class="genre-btn">
+
+Explore Books
+
+</a>
+
+</div>
+
+</section>
+
+<section id="crime" class="genre-section container">
+
+<div class="genre-card crime">
+
+<h2>🕵️ Crime</h2>
+
+<p>
+
+Crime fiction revolves around investigations,
+criminal activities and mystery solving.
+
+</p>
+
+<ul>
+
+<li>Sherlock Holmes</li>
+
+<li>Murder on the Orient Express</li>
+
+</ul>
+
+<a href="Books.html" class="genre-btn">
+
+Explore Books
+
+</a>
+
+</div>
+
+</section>
+
+<section id="fiction" class="genre-section container">
+
+<div class="genre-card fiction">
+
+<h2>📖 Fiction</h2>
+
+<p>
+
+Fiction allows imagination to bring experiences,
+characters and journeys to life.
+
+</p>
+
+<ul>
+
+<li>The Alchemist</li>
+
+<li>Harry Potter</li>
+
+<li>The Great Gatsby</li>
+
+</ul>
+
+<a href="Books.html" class="genre-btn">
+
+Explore Books
+
+</a>
+
+</div>
+
+</section>
+
+<section id="nonfiction" class="genre-section container">
+
+<div class="genre-card nonfiction">
+
+<h2>🧠 Non-Fiction</h2>
+
+<p>
+
+Non-fiction is based on real events,
+people and true experiences.
+
+</p>
+
+<ul>
+
+<li>Wings of Fire</li>
+
+<li>The Diary of a Young Girl</li>
+
+</ul>
+
+<a href="Books.html" class="genre-btn">
+
+Explore Books
+
+</a>
+
+</div>
+
+</section>
+
+<section id="fantasy" class="genre-section container">
+
+<div class="genre-card fantasy">
+
+<h2>🧙 Fantasy</h2>
+
+<p>
+
+Fantasy literature introduces magical worlds,
+mythical creatures and extraordinary adventures.
+
+</p>
+
+<ul>
+
+<li>Harry Potter</li>
+
+</ul>
+
+<a href="Books.html" class="genre-btn">
+
+Explore Books
+
+</a>
+
+</div>
+
+</section>
+
+<section id="drama" class="genre-section container">
+
+<div class="genre-card drama">
+
+<h2>🎭 Drama</h2>
+
+<p>
+
+Drama focuses on emotional conflicts,
+human relationships and powerful storytelling.
+
+</p>
+
+<ul>
+
+<li>Hamlet</li>
+
+<li>Macbeth</li>
+
+</ul>
+
+<a href="Books.html" class="genre-btn">
+
+Explore Books
+
+</a>
+
+</div>
+
+</section>
+
+<section id="historical" class="genre-section container">
+
+<div class="genre-card historical">
+
+<h2>🏛 Historical Fiction</h2>
+
+<p>
+
+Historical literature blends storytelling
+with important real-world events.
+
+</p>
+
+<ul>
+
+<li>A Tale of Two Cities</li>
+
+</ul>
+
+<a href="Books.html" class="genre-btn">
+
+Explore Books
+
+</a>
+
+</div>
+
+</section>
+
+<section id="poetry" class="genre-section container">
+
+<div class="genre-card poetry">
+
+<h2>✒ Poetry</h2>
+
+<p>
+
+Poetry expresses thoughts and emotions
+through rhythm, imagery and language.
+
+</p>
+
+<ul>
+
+<li>The Prophet</li>
+
+<li>Gitanjali</li>
+
+</ul>
+
+<a href="Books.html" class="genre-btn">
+
+Explore Books
+
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Literary World Explorer |
+Exploring Every Genre, One Story At A Time
+
+</footer>
+
+
+
+</body>
+</html>

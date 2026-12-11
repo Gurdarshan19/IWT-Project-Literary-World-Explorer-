@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Literary World Explorer | Authors</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Georgia, serif;
+background:#fdf7f0;
+}
+
+.navbar{
+background:#4a2c2a;
+}
+
+.navbar-brand{
+color:#f4a261 !important;
+font-size:clamp(2rem,3vw,3rem);
+font-weight:bold;
+}
+
+.nav-link{
+color:white !important;
+font-size:clamp(1.5rem,2vw,2rem);
+margin-left:15px;
+}
+
+.nav-link:hover{
+color:#f4a261 !important;
+}
+
+.hero{
+
+min-height:70vh;
+
+background:
+linear-gradient(
+rgba(0,0,0,.6),
+rgba(0,0,0,.6)),
+url("library.jpg");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+text-align:center;
+
+color:white;
+
+padding:40px;
+}
+
+.hero h1{
+
+font-size:clamp(4rem,8vw,7rem);
+
+font-weight:bold;
+
+margin-bottom:20px;
+}
+
+.hero p{
+
+font-size:clamp(2rem,3vw,3rem);
+
+max-width:1000px;
+
+margin:auto;
+}
+
+.section-title{
+
+font-size:clamp(4rem,6vw,6rem);
+
+color:#4a2c2a;
+
+text-align:center;
+
+margin-bottom:60px;
+}
+
+.author-section{
+
+padding:100px 20px;
+}
+
+.author-card{
+
+background:white;
+
+border-radius:25px;
+
+overflow:hidden;
+
+height:100%;
+
+box-shadow:
+0 10px 30px rgba(0,0,0,.15);
+
+transition:.4s ease;
+}
+
+.author-card:hover{
+
+transform:
+translateY(-10px)
+scale(1.02);
+}
+
+.author-card img{
+
+width:100%;
+
+height:500px;
+
+object-fit:cover;
+}
+
+.author-content{
+
+padding:35px;
+}
+
+.author-content h3{
+
+font-size:3rem;
+
+color:#4a2c2a;
+
+margin-bottom:20px;
+}
+
+.author-content p{
+
+font-size:1.7rem;
+
+line-height:1.8;
+}
+
+.read-btn{
+
+display:inline-block;
+
+margin-top:15px;
+
+padding:15px 25px;
+
+font-size:1.5rem;
+
+background:#f4a261;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:12px;
+}
+
+.read-btn:hover{
+
+background:#e76f51;
+
+color:white;
+}
+
+.quote-section{
+
+background:#4a2c2a;
+
+color:white;
+
+text-align:center;
+
+padding:100px 30px;
+}
+
+.quote-section p{
+
+font-size:clamp(2.5rem,4vw,4rem);
+
+font-style:italic;
+}
+
+.quote-section h4{
+
+margin-top:20px;
+
+font-size:2rem;
+}
+
+footer{
+
+background:#2d1a18;
+
+color:white;
+
+text-align:center;
+
+padding:25px;
+
+font-size:1.5rem;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+
+<div class="container">
+
+<a class="navbar-brand" href="Home.html">
+
+📚 Literary World Explorer
+
+</a>
+
+<button
+class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="Home.html">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="Books.html">Books</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="Authors.html">Authors</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="Genres.html">Genres</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="Reading.html">Reading</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div>
+
+<h1>
+
+✍ Meet The Literary Legends
+
+</h1>
+
+<p>
+
+Discover the brilliant minds whose words continue
+to inspire, educate and transform readers across generations.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="author-section container">
+
+<h2 class="section-title">
+
+Classic Literary Giants
+
+</h2>
+
+<div class="row g-5">
+
+<div class="col-xl-4">
+
+<div class="author-card">
+
+<img src="Shakespare.png">
+
+<div class="author-content">
+
+<h3>William Shakespeare</h3>
+
+<p>
+
+Born: 1564
+
+</p>
+
+<p>
+
+Major Works:
+Hamlet, Macbeth, Romeo and Juliet
+
+</p>
+
+<p>
+
+Widely regarded as the greatest playwright
+in the English language.
+
+</p>
+
+<a target="_blank"
+href="https://en.wikipedia.org/wiki/William_Shakespeare"
+class="read-btn">
+
+Read More
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-xl-4">
+
+<div class="author-card">
+
+<img src="Janeausten.png">
+
+<div class="author-content">
+
+<h3>Jane Austen</h3>
+
+<p>
+
+Born: 1775
+
+</p>
+
+<p>
+
+Major Works:
+Pride and Prejudice, Emma
+
+</p>
+
+<p>
+
+Known for realistic portrayals of society,
+marriage and human relationships.
+
+</p>
+
+<a target="_blank"
+href="https://en.wikipedia.org/wiki/Jane_Austen"
+class="read-btn">
+
+Read More
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-xl-4">
+
+<div class="author-card">
+
+<img src="Dickens.png">
+
+<div class="author-content">
+
+<h3>Charles Dickens</h3>
+
+<p>
+
+Born: 1812
+
+</p>
+
+<p>
+
+Major Works:
+A Tale of Two Cities, Oliver Twist
+
+</p>
+
+<p>
+
+A literary giant whose works explored social
+issues and Victorian life.
+
+</p>
+
+<a target="_blank"
+href="https://en.wikipedia.org/wiki/Charles_Dickens"
+class="read-btn">
+
+Read More
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="author-section container">
+
+<h2 class="section-title">
+
+Modern Literary Voices
+
+</h2>
+
+<div class="row g-5">
+
+<div class="col-xl-4">
+
+<div class="author-card">
+
+<img src="george.png">
+
+<div class="author-content">
+
+<h3>George Orwell</h3>
+
+<p>
+
+Major Works:
+1984, Animal Farm
+
+</p>
+
+<p>
+
+Known for political satire and commentary
+on power and society.
+
+</p>
+
+<a target="_blank"
+href="https://en.wikipedia.org/wiki/George_Orwell"
+class="read-btn">
+
+Read More
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-xl-4">
+
+<div class="author-card">
+
+<img src="Paulo.png">
+
+<div class="author-content">
+
+<h3>Paulo Coelho</h3>
+
+<p>
+
+Major Work:
+The Alchemist
+
+</p>
+
+<p>
+
+Famous for inspirational and spiritual fiction
+that emphasises personal destiny.
+
+</p>
+
+<a target="_blank"
+href="https://en.wikipedia.org/wiki/Paulo_Coelho"
+class="read-btn">
+
+Read More
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-xl-4">
+
+<div class="author-card">
+
+<img src="Rowling.png">
+
+<div class="author-content">
+
+<h3>J. K. Rowling</h3>
+
+<p>
+
+Major Work:
+Harry Potter Series
+
+</p>
+
+<p>
+
+Created one of the most influential fantasy
+universes in modern literature.
+
+</p>
+
+<a target="_blank"
+href="https://en.wikipedia.org/wiki/J._K._Rowling"
+class="read-btn">
+
+Read More
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="author-section container">
+
+<h2 class="section-title">
+
+Inspirational Writers
+
+</h2>
+
+<div class="row g-5">
+
+<div class="col-lg-4">
+
+<div class="author-card">
+
+<img src="tagore.png">
+
+<div class="author-content">
+
+<h3>Rabindranath Tagore</h3>
+
+<p>
+
+Poet, philosopher and Nobel Laureate.
+
+</p>
+
+<p>
+
+Known for Gitanjali and profound literary
+contributions to world literature.
+
+</p>
+
+<a target="_blank"
+href="https://en.wikipedia.org/wiki/Rabindranath_Tagore"
+class="read-btn">
+
+Read More
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="author-card">
+
+<img src="Apj.png">
+
+<div class="author-content">
+
+<h3>A. P. J. Abdul Kalam</h3>
+
+<p>
+
+Scientist, teacher and author.
+
+</p>
+
+<p>
+
+Inspired millions through Wings of Fire and
+his vision for education and innovation.
+
+</p>
+
+<a target="_blank"
+href="https://en.wikipedia.org/wiki/A._P._J._Abdul_Kalam"
+class="read-btn">
+
+Read More
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="author-card">
+
+<img src="Gibran.png">
+
+<div class="author-content">
+
+<h3>Kahlil Gibran</h3>
+
+<p>
+
+Major Work:
+The Prophet
+
+</p>
+
+<p>
+
+Renowned for poetic reflections on love,
+life and spirituality.
+
+</p>
+
+<a target="_blank"
+href="https://en.wikipedia.org/wiki/Kahlil_Gibran"
+class="read-btn">
+
+Read More
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="quote-section">
+
+<p>
+
+"The purpose of a writer is to keep civilisation from destroying itself."
+
+</p>
+
+<h4>
+
+— Albert Camus
+
+</h4>
+
+</section>
+
+<footer>
+
+© 2026 Literary World Explorer |
+Celebrating The Minds Behind The Masterpieces
+
+</footer>
+
+
+
+</body>
+</html>
